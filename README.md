@@ -1,7 +1,7 @@
 <div align="center">
   <h1>🚗 GTA San Andreas Universe</h1>
   <p>Explore. Drive. Survive. — A cinematic web experience inspired by the legendary game.</p>
-  <a href="https://hamiparsa.github.io/Gta-SanAndreas/">
+  <a href="https://honestdev125.github.io/Gta-SanAndreas/">
     <img src="https://img.shields.io/badge/View_Live_Project-000?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </div>
@@ -92,7 +92,7 @@ This project showcases professional-level front-end architecture and creativity 
 
 ## 👨‍💻 Author
 
-**Developed by:** [Hami Parsa](https://github.com/hamiparsa)  
+**Developed by:** [Niku Namada](https://github.com/honestdev125)  
 💬 Front-End Developer | Crafting cinematic and modern web experiences  
 
 ---
